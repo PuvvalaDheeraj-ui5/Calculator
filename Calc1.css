@@ -1,0 +1,111 @@
+body{
+    background: #f2f6fc;
+     background:url(ai-generated-8742331_1280.png);
+    margin:0;
+    padding:0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.header{
+    
+    background: linear-gradient(90deg #182848 0%, #4b6cb7 100%);
+    height: 70px;
+    width:100%;
+}
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.3); /* dark overlay to make text readable */
+  z-index: -1;
+}
+
+.section{
+    min-width: 320px;
+    max-width: 400px;
+    margin:40px auto 30px auto;
+    padding:32px 24px 32px 24px;
+    border-radius: 14px;
+    box-shadow: 10px 10px 0 #55a6d2;
+    background: #044174;
+    display:felx;
+    flex-direction: column;
+    align-items: center;
+}
+input[type="number"],select{
+    font-size: 1.1rem;
+    margin:10px 8px;
+    padding:9px 13px;
+    outline:none;
+    transition:border 0.2s;
+    font-family: 'Times New Roman', Times, serif;
+    align-items: center;
+    margin-left: 90px;
+}
+input[type="number"]:focus, select:focus {
+    border: 1.5px solid #4b6cb7;
+}
+input,select{
+    margin-left: 170px;
+    align-items: center;
+    justify-content: center;
+}
+.btn-submit{
+    width:100%;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    background-color: #00ffb7;
+    border-radius: 10px;
+    outline:none;
+    border:none;
+    padding:10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    cursor:pointer;
+    font-weight:bolder;
+    transition:all 0.3s ease;
+}
+.btn-submit:hover{
+    background-color: #35a162;
+    transform: scale(1.05);
+}
+h1{
+    justify-self:center;
+    margin-top: 0px;
+    margin-bottom: auto;
+    color: #f2f6fc;
+    font-family:'Times New Roman', Times, serif;
+    padding:40px;
+}
+h3#result{
+    margin-top: 18px;
+    color: #ffffff;
+    font-size: 1.18rem;
+    min-height: 26px;
+    letter-spacing: 0.5px;
+    font-family: 'Times New Roman', Times, serif;
+}
+h3{
+    justify-self:center;
+    margin-top: 0px;
+    margin-bottom: auto;
+    color: #f2f6fc;
+    font-family:'Times New Roman', Times, serif;
+    padding:10px;
+}   
+.footer {
+    text-align: center;
+    padding: 18px 0 10px 0;
+    font-size: 1.08rem;
+    letter-spacing: 1px;
+    font-weight: 500;
+    background-color: rgb(12, 158, 146); 
+    color: #f0f1f0;
+    box-shadow: 0 -1px 6px #aaa2;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
